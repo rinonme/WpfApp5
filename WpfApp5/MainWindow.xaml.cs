@@ -1,6 +1,6 @@
 ﻿using System.Windows;
 
-namespace _2026_WpfApp5
+namespace WpfApp5
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml
