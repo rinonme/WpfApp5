@@ -6,7 +6,7 @@ using System.Text.Json.Serialization;
 using System.Text.Unicode;
 using System.Windows;
 
-namespace _2026_WpfApp5
+namespace WpfApp5
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml
